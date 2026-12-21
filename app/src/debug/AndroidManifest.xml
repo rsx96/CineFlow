@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- Debug-only isolated experiment harness. Not exported, no launcher, no intent filter. -->
+        <activity
+            android:name="com.cineflow.app.debug.experiment.DebugWvcExperimentActivity"
+            android:exported="false"
+            android:label="@string/debug_wvc_experiment_title"
+            android:theme="@style/Theme.CineFlow" />
+
+        <!-- Debug-only FileProvider for one selected completed local download handoff.
+             Narrowly scoped to app-private files/downloads/ only. Not present in main/release. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.debug.localdownload.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/debug_local_download_file_paths" />
+        </provider>
+    </application>
+
+</manifest>
