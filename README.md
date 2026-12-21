@@ -11,8 +11,6 @@ CineFlow is a single-module Android application (`com.cineflow.app`) for browsin
 - Downloads: VOD-only HLS downloads with fMP4/TS output and indexing; live and encrypted streams are rejected.
 - Casting: a disclosure-gated `ACTION_VIEW` handoff to WVC. Receiver playback is **not** verified.
 
-CineFlow does not decrypt protected streams, bypass DRM, or modify other apps (OneTV / DirectStreamPlayer are out of scope).
-
 ## Prerequisites
 
 - JDK 17 and Android SDK; `compileSdk 37`, `minSdk 29`, `targetSdk 37`.
